@@ -134,7 +134,15 @@ I'm always open to learning, collaborating, sharing ideas and connecting with pe
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<!-- https://www.linkedin.com/in/riya-sharma-592163329?utm_source=share_via&utm_content=profile&utm_medium=member_android -->
+<div align="center">
+
+<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/riya-sharma-592163329?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="[https://www.instagram.com/YOUR-INSTAGRAM-USERNAME/](https://www.instagram.com/riya_sharma_2886?jplx=MWNtODR1a2JraTc1Zw==)" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
 </div>
 
