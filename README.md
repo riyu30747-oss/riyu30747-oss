@@ -37,7 +37,7 @@ I believe in continuous learning, teamwork, creativity, and innovation. My journ
 
 ### Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python" />
 </p>
 
 ### Web Development
