@@ -159,34 +159,24 @@ I enjoy collaborating with people, organizing activities, sharing ideas and lear
 
 I'm always open to learning, collaborating, sharing ideas and connecting with people who are passionate about technology.
 
+## 🤝 Let's Connect!
+
 <div align="center">
 
-<a href="https://github.com/riyu30747-oss">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/riyu30747-oss" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<div align="center"> 
+<a href="https://www.linkedin.com/in/riya-sharma-592163329/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-<div align="center"> 
-
-<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/riya-sharma-592163329?utm_source=share_via&utm_content=profile&utm_medium=member_android)">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a> 
-
-<div align="center"> 
-
-<div align="center"> 
-  
-<a href="[https://www.instagram.com/YOUR-INSTAGRAM-USERNAME/](https://www.instagram.com/riya_sharma_2886?jplx=MWNtODR1a2JraTc1Zw==)">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a> 
-
-<div align="center">
-
-<div align="center">
-
-<a href="[https://riyasharma.vercel.app/]">
+<a href="https://riyasharma.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/riya_sharma_2886/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 </div>
