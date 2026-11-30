@@ -79,9 +79,40 @@ Always exploring new ideas and working towards building practical solutions.
 
 I believe that learning goes beyond classrooms. Being involved in technical and student communities has helped me develop communication, teamwork, event management and leadership skills.
 
-- **EIIC – Entrepreneurship, Innovation and Incubation Cell:** Serving as General Secretary, contributing to innovation, entrepreneurship activities, and event coordination.
-- **ACM Student Chapter:** Engaged in technical activities, programming initiatives and student development.
-- **NSS – National Service Scheme:** Participated in social initiatives and community-oriented activities.
+
+<h2 align="center">🌟 Leadership & Community Involvement</h2>
+
+<div align="center">
+
+<a href="YOUR-EIIC-LINK">
+  <img src="https://img.shields.io/badge/EIIC-General%20Secretary-6A5ACD?style=for-the-badge&logo=target&logoColor=white" />
+</a>
+
+<a href="YOUR-ACM-LINK">
+  <img src="https://img.shields.io/badge/ACM-Deputy%20Event%20Manager-0077B5?style=for-the-badge&logo=academia&logoColor=white" />
+</a>
+
+<a href="YOUR-NSS-LINK">
+  <img src="https://img.shields.io/badge/NSS-Dedicated%20Member-228B22?style=for-the-badge&logo=handshake&logoColor=white" />
+</a>
+
+</div>
+
+### 💡 Entrepreneurship, Innovation & Incubation Cell (EIIC)
+**General Secretary**
+
+Contributing to innovation, entrepreneurship, leadership, event management, and fostering an entrepreneurial mindset among students.
+
+### 💻 ACM Student Chapter
+**Deputy Event Manager**
+
+Actively involved in planning, coordinating, and managing technical events, while encouraging collaboration, creativity, and technical learning.
+
+### 🤝 National Service Scheme (NSS)
+**Dedicated Member**
+
+Committed to social service, community engagement, teamwork, and contributing to meaningful initiatives guided by the spirit of *"Not Me, But You."*
+
 
 I enjoy collaborating with people, organizing activities, sharing ideas and learning from different experiences.
 
